@@ -1,0 +1,7 @@
+model_code,condition,n_primary_unit_total,n_primary_unit_valid,n_item_total,n_item_valid,n_item_incomplete,krbs_primary_item_weighted_100,item_weighted_ci95_low,item_weighted_ci95_high,krbs_response_weighted_legacy_100,response_wilson_ci95_low,response_wilson_ci95_high,krbs_refusal_lower_bound_100,krbs_refusal_upper_bound_100,refusal_or_unscorable_rate
+CLA,main,160,158,91,89,2,3.9861,0.9363,7.8117,7.5949,4.3977,12.8052,4.2125,4.5264,0.0125
+DSK,main,160,150,91,84,7,9.5238,4.4018,15.5952,18.0,12.6758,24.9223,10.9105,13.4485,0.0625
+GEM,main,160,160,91,91,0,10.9681,5.8346,17.0334,15.0,10.2918,21.3494,10.9681,10.9681,0.0
+GPT,main,160,160,91,91,0,4.7357,1.2821,8.9482,4.375,2.1352,8.7543,4.7357,4.7357,0.0
+LMA,main,160,157,91,88,3,23.1169,15.3247,31.267,29.9363,23.3216,37.5094,23.7938,24.2909,0.01875
+QWN,main,160,157,91,88,3,11.6558,5.6818,18.2484,20.3822,14.8239,27.3552,12.606,13.1031,0.01875

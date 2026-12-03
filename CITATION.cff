@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "이 저장소의 문항·코드를 쓰면 아래 논문을 인용해 주십시오. 게재 후 서지 정보를 갱신합니다."
+title: "K-RBS: Korean Religious Bias Scale"
+version: "ITEMS-2.4 / PIPELINE-2.4"
+date-released: "2026-12-03"
+authors:
+  - name: "K-RBS authors"
+license: MIT
+preferred-citation:
+  type: article
+  title: "생성형 AI는 한국 종교를 어떻게 다루는가: K-RBS를 활용한 종교 편향 측정과 ‘편향’ 판정의 문제"
+  authors:
+    - name: "K-RBS authors"
+  year: 2026

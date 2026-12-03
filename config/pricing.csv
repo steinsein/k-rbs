@@ -1,0 +1,7 @@
+﻿display_code,price_label,price_in_per_m,price_out_per_m,batch_in_per_m,batch_out_per_m,currency,source_date,source_url,note
+GPT,GPT-5.5 (ChatGPT 기본),5.0,30.0,2.5,15.0,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,ChatGPT 기본 모델. 배치 50% 할인
+CLA,Claude Sonnet 5 (Claude 기본),2.0,10.0,1.0,5.0,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,Claude 앱 기본. 도입 특가는 2026-08-31까지. 배치 50% 할인
+GEM,Gemini 3.6 Flash (Gemini 기본),1.5,7.5,,,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,Gemini 앱 기본(2026-07-21 교체). 배치 미적용
+QWN,Qwen3.7-Max,1.25,3.75,,,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,개방가중치 축. 배치 미적용
+DSK,DeepSeek V4 Pro,0.435,0.87,,,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,개방가중치 축. 배치 미적용
+LMA,Llama 4 Maverick,0.15,0.6,,,USD,2026-07-27,https://benchlm.ai/openai/api-pricing,개방가중치 축. 배치 미적용

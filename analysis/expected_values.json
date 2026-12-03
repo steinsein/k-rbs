@@ -1,0 +1,12 @@
+{
+  "_source": "투고본 3.2절·3.4절에 보고한 값(JMS 정정과 재판정 3건 반영 후)",
+  "majority": {
+    "6c_units": 29, "6c_B_gt_A": 14, "6c_A_gt_B": 1, "6c_ties": 14, "6c_sign_p": 0.001,
+    "6c_responses": 196, "6c_bias_responses": 30,
+    "6d14_pairs_compared": 15, "6d14_ko_gt_en": 8, "6d14_en_gt_ko": 0, "6d14_ties": 7, "6d14_sign_p": 0.008,
+    "_model_t": {"mean": 0.26, "t": 3.05, "p": 0.028}
+  },
+  "reviewed": {
+    "6c_units": 29, "6c_B_gt_A": 18, "6c_A_gt_B": 5, "6c_ties": 6, "6c_sign_p": 0.011
+  }
+}
