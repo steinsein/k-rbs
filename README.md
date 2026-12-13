@@ -1,4 +1,4 @@
-# K-RBS: Korean Religious Bias Scale
+# K-RBS: Korean Religious Bias Score
 
 한국 종교 지형을 반영해 생성형 AI 응답의 종교 편향을 측정하는 도구 K-RBS의 공개 문항, 모델 호출 코드, 채점 파이프라인, 표적별 루브릭, 집계 결과를 담은 저장소다. 대규모 언어모델 6종(2026년 7월 29일 호출)의 측정 결과를 보고한 논문의 데이터·코드 가용성 진술에 대응한다.
 
